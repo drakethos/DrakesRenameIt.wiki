@@ -1,4 +1,4 @@
-# DrakesRenameIt V0.1.1 Beta
+# DrakesRenameIt V0.1.2 Beta
 A much needed mod for Valheim that lets you rename any items. Great for roleplay or just plain fun! Want to let your friends know, that axe is totaly yours? Prank a friend by changing his favorite axe.
 ### How to use:
 Simply Press shift + right click on any item you want to rename.
@@ -61,7 +61,9 @@ Quirks:
 Contact me:
 - Want to drop a line tell me how I'm doing.
 -Report a bug (THATS NOT IN THE KNOWN ISSUES ALREADY),
-or a request for new features.
+-or a request for new features.
 - I cannot guarentee the request will be met but if theres a high enough demand and the ask isnt too difficult I may take it into consideration.
+
 Email: Drakethos@gmail.com
+
 Discord: Drakethos!
