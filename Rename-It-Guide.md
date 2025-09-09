@@ -18,6 +18,9 @@ Easy to use Shift + Right click in inventory: You can recolor and even keep loca
 <p>Start your own rock collection:</p>
 <img width="274" height="137"  alt="image" src="https://github.com/user-attachments/assets/e0fb0e16-db7b-4988-aae3-8343061c395a" />
 
+<p>New now we have descriptions!</p>
+<img width="264" height="260" alt="image" src="https://github.com/user-attachments/assets/a33411d4-4e0d-49c2-977a-f19fe03eb83a" />
+
 ### Features with rename:
 - Fully supports the same sign codes like <color=blue> <b>bold</b> etc for full information check offical Valheim documentation
   on sign features.
